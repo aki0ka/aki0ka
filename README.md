@@ -7,18 +7,15 @@ Patent Attorney · 東京
 
 ## 公開プロジェクト
 
-### 🔍 [patent-checker](https://github.com/aki0ka/patent-checker)
-日本語特許明細書の**自動方式チェックCLI／GUIツール**。
+### 🔍 [meisai-checker](https://github.com/aki0ka/meisai-checker)
+日本語特許明細書の**自動方式チェックCLI／GUIツール**。完全ローカル動作で、入力した明細書は外部に送信されません。
 
 - 請求項の前記照応・符号一致・サポート要件など **9項目**を自動検査
 - fugashi（MeCab）による形態素解析で日本語特有の表現に対応
 - Claude などの LLM エージェントから使える **MCP サーバー**として動作
 - 対応形式：J-PlatPat 公報 / 出願書類（テキスト・Word・PDF）
 
-```
-pip install patent-checker
-patent-checker check 明細書.txt
-```
+ZIPをダウンロードして展開し、`start.bat`（Windows）または `start.command`（Mac）をダブルクリックするだけで動きます。
 
 ---
 
